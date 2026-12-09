@@ -1,0 +1,80 @@
+# Melody Koh
+
+> Melody Koh is a partner at NextView Ventures and the former head of product at Blue Apron. An investor who builds: she writes Ground Truth, essays on building products with AI, and ships her own software.
+
+Melody Koh is a partner at NextView Ventures (seed-stage venture capital, New York). She was the first product hire at Blue Apron and led product, design and data science through its IPO. She writes Ground Truth, a publication on building products with AI, and builds her own software with AI coding agents.
+
+## Ground Truth essays
+
+- [The grader is the ceiling](https://melodykoh.substack.com/p/the-grader-is-the-ceiling): Outcomes, your experts' answers, or your experts' reasoning: the one you pick caps the product
+- [The Denominator](https://melodykoh.substack.com/p/the-denominator): An agent told me about a mistake weeks after the fact, and I trust it more for that. A product shouldn't have to count on the model volunteering
+- [Persistent Without Judgment](https://melodykoh.substack.com/p/persistent-without-judgment): The rule I give a junior colleague is the test for an agent
+- [The Third Layer](https://melodykoh.substack.com/p/the-third-layer): The one review no model can do for you
+- [The Frictionless Bargain](https://melodykoh.substack.com/p/the-frictionless-bargain): The best onboarding I've had with an AI product yet — and the trade it quietly slips through
+- [Consensus by Construction](https://melodykoh.substack.com/p/consensus-by-construction): In a business built on rare exceptions, agreement is the wrong test
+- [What I Didn't See Coming](https://melodykoh.substack.com/p/what-i-didnt-see-coming): A year of building with coding agents, and the moments that changed how I work
+- [The Autonomous Middle](https://melodykoh.substack.com/p/the-autonomous-middle): How to build a sandwich around knowledge work, not just code
+- [Wrapping the Unpredictable Genius](https://melodykoh.substack.com/p/wrapping-the-unpredictable-genius): The model is the one part of an AI product anyone can copy. The advantage is the sum of the rest.
+- [The Memory Problem Isn't Retrieval](https://melodykoh.substack.com/p/the-memory-problem-isnt-retrieval): What's actually solved in AI memory, what isn't, and the gap you keep hitting
+- [Show Me Your Mech](https://melodykoh.substack.com/p/show-me-your-mech): The AI-era hiring test for the kind of learning you can't fake
+- [The Verification Tax](https://melodykoh.substack.com/p/the-verification-tax): Why 5x output doesn't have to come with 5x review
+- [The Country of Geniuses Test](https://melodykoh.substack.com/p/the-country-of-geniuses-test): What people are getting wrong about what AI replaces
+- [How the Agent Web Gets Built](https://melodykoh.substack.com/p/how-the-agent-web-gets-built): Why incumbents will toll themselves out of relevance
+- [In the Meantime](https://melodykoh.substack.com/p/in-the-meantime): Why I’m betting the ceiling is rising faster than the floor
+- [The Build-vs-Buy Reset](https://melodykoh.substack.com/p/the-build-vs-buy-reset): AI productivity now scales with how well the system fits the user, which forces every company into two decisions, not one.
+- [What GLP-1 and Claude Code Have in Common](https://melodykoh.substack.com/p/what-glp-1-and-claude-code-have-in): An Input-Metric Bubble, a managed-deployment playbook, and the startup category this creates
+- [The Judgment Layer](https://melodykoh.substack.com/p/the-judgment-layer): When the feedback loop can't close
+- [Single-Player Mode](https://melodykoh.substack.com/p/single-player-mode): What happens when a coding agent becomes your team's operating system
+- [The Context Gate](https://melodykoh.substack.com/p/the-context-gate): What breaks when AI agents go from working for you to working with the outside world
+- [Who Captures the Value?](https://melodykoh.substack.com/p/who-captures-the-value): When the cost of code trends toward zero, what's left to compete on
+- [The Four Relationships with AI](https://melodykoh.substack.com/p/the-four-relationships-with-ai): What changes at each threshold — and how to cross the next one
+- [The Consensus Machine](https://melodykoh.substack.com/p/the-consensus-machine): What 140 years of automation tells us about AI and jobs
+- [The Leash Length Problem](https://melodykoh.substack.com/p/the-leash-length-problem): What managing people teaches us about managing AI — and where the analogy breaks
+- [The Snapshot Problem](https://melodykoh.substack.com/p/the-snapshot-problem): Why smart people can look at AI and see completely different realities
+- [The Trust-Utility Curve](https://melodykoh.substack.com/p/the-trust-utility-curve): The permission problem that looks like a capability problem
+- [Why Your 50th AI Session Isn't Better Than Your 5th](https://melodykoh.substack.com/p/why-your-50th-ai-session-isnt-better): Building systems that make AI collaboration compound over time
+- [The Confidence Gap](https://melodykoh.substack.com/p/the-confidence-gap): What building a broken AI skill taught me about trusting AI in unfamiliar territory
+- [The Structural Divide](https://melodykoh.substack.com/p/the-structural-divide): Why Enterprise AI Productivity Lags Individual Breakthroughs
+
+## Things she has built
+
+- Hanzi Dojo: A Mandarin practice app for kids, with three drills and dojo belts to earn. I built it so my kids learn the traditional characters I grew up with, a few minutes a day. https://hanzi-dojo.vercel.app
+- 臥龍傳, a Three Kingdoms game: A tactics game for iPad set in the Three Kingdoms, with the Chinese read aloud. I made it so reading practice comes inside a story my kids want to finish. https://kongming-ipad-game.vercel.app
+- The Mini Mint: A pretend bank and brokerage with play money. I built it so saving, interest and investing are things my kids do, not things I explain.
+- Who trains the agent?: An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves. https://lab.melodykoh.com/who-trains-the-agent/
+- Learning Loop: An open-source skill for Claude Code that writes down what a working session taught me before the session ends. I built it because the lessons kept disappearing. https://github.com/melodykoh/learning-loop-skill
+- The Automation Curve: A method for deciding how much of a recurring task to hand to AI: push for full automation, find where it breaks, walk back. It started with planning a ski trip. https://github.com/melodykoh/automation-curve
+- Content Machine: How I use Claude Code to turn working notes into a steady publishing rhythm. I shared it because people kept asking how the essays get made. https://github.com/melodykoh/content-machine
+- Runway Rockets: A small storefront for handmade toy airplanes, each sold with its own build manual. I built it so a kid's designs could become a real, tiny business.
+- Lego World: A catalog of my son's Lego creations with photos and notes. I built it so the builds outlive the moment they get taken apart.
+- Homework planner: A printable one-page view of the week's homework with a finish line for each day. I made it to end the Sunday-night scramble.
+
+## Talks and podcasts
+
+- What VCs Actually Bet On, Leslie Founders Roundtable, NYU Entrepreneurial Institute. A written recap of the session. (Jun 2026) https://entrepreneur.nyu.edu/blog/2026/06/30/what-vcs-actually-bet-on-melody-koh-on-early-stage-investing/
+- The Future of Venture Capital: AI, Seed Investing, and the New Founder Playbook, Dakota Live! podcast with Robert Morier. Also on YouTube. (Jun 2026) https://www.dakota.com/podcasts/the-future-of-venture-capital-ai-seed-investing-and-the-new-founder-playbook
+- What Founders Get Wrong About AI, Lynx AI Frontier Summit, New York. (2026) https://luma.com/lynx-ai-frontier-summit
+- Product Meets Investing, The Age of Product series, Kauffman Fellows podcast, with SC Moatti. (2022) https://www.kauffmanfellows.org/journal/the-age-of-product-outperforming-in-the-faang-era
+- The role of product manager, Q&A in DIGITIMES, from the Anchor Roundtable: Women in Venture. (Jun 2021) https://apps.digitimes.com/news/a20210623VL200.html
+- Scaling a Product Organization, Product Talk podcast, episode 105, Products That Count. (Jun 2020) https://productsthatcount.libsyn.com/ep105-nextview-ventures-partner-fmr-blue-apron-product-head-on-scaling-a-product-organization
+- Leading product at a high-growth company, Inside Intercom podcast with Des Traynor. (Dec 2017) https://www.intercom.com/blog/podcasts/nextview-ventures-melody-koh
+
+## NextView investments she has written about
+
+- Onboard AI (2025): https://nextview.vc/blog/announcing-our-investment-in-onboard-ai/
+- Prequel (2023): https://nextview.vc/blog/why-we-invested-in-prequel-the-future-of-etl-and-data-sharing/
+- HomePace (2022): https://nextview.vc/blog/why-nextview-invested-in-homepace/
+- Opus (2020): https://nextview.vc/blog/why-we-invested-in-opus/
+- Ten Little (2020): https://nextview.vc/blog/our-investment-in-ten-little/
+- Summer (2019): https://nextview.vc/blog/meet-summer-our-portfolio-company-changing-the-student-loan-landscape/
+- Properly (2018): https://nextview.vc/blog/meet-our-newest-investment-properly/
+
+## Profiles
+
+- https://melodykoh.substack.com
+- https://www.linkedin.com/in/melodykoh/
+- https://x.com/melodykoh
+- https://www.threads.com/@melodykoh
+- https://github.com/melodykoh
+- https://medium.com/@melodykoh
+- https://nextview.vc/team/melody-koh/

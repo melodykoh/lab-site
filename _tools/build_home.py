@@ -34,7 +34,7 @@ TILES = [
  dict(name="Hanzi Dojo", art=("icon", "assets/hanzi-dojo.png"), url="https://hanzi-dojo.vercel.app", link="Open the demo",
       text="A Mandarin practice app for kids, with three drills and dojo belts to earn. I built it so my kids learn the traditional characters I grew up with, a few minutes a day."),
  dict(name="臥龍傳, a Three Kingdoms game", art=("img", "assets/kongming.jpg"), url="https://kongming-ipad-game.vercel.app", link="Play it",
-      text="A tactics game for iPad set in the Three Kingdoms, with the Chinese read aloud. I made it so reading practice comes inside a story my kids want to finish."),
+      text="A Three Kingdoms tactics game for iPad, with the Chinese read aloud. It is my homage to 孔明傳, the KOEI game I played as a kid, made easier so my own kids can play it."),
  dict(name="The Mini Mint", art=("img", "assets/mini-mint.jpg"), url=None, link="Private, for my family",
       text="A family bank ledger for my kids' real money: cash, a money-market fund, CDs and stocks, with real gains that I pay out. I built it so saving, interest and investing are things they do, not things I explain."),
  dict(name="Who trains the agent?", art=("word", "who trains the agent?"), url="https://lab.melodykoh.com/who-trains-the-agent/", link="Explore the map",

@@ -35,7 +35,7 @@ TILES = [
       text="A Mandarin practice app for kids, with three drills and dojo belts to earn. I built it so my kids learn the traditional characters I grew up with, a few minutes a day."),
  dict(name="臥龍傳, a Three Kingdoms game", art=("img", "assets/kongming.jpg"), url="https://kongming-ipad-game.vercel.app", link="Play it",
       text="A tactics game for iPad set in the Three Kingdoms, with the Chinese read aloud. I made it so reading practice comes inside a story my kids want to finish."),
- dict(name="The Mini Mint", art=("icon", "assets/mini-mint.png"), url=None, link="Private, for my family",
+ dict(name="The Mini Mint", art=("img", "assets/mini-mint.jpg"), url=None, link="Private, for my family",
       text="A pretend bank and brokerage with play money. I built it so saving, interest and investing are things my kids do, not things I explain."),
  dict(name="Who trains the agent?", art=("word", "who trains the agent?"), url="https://lab.melodykoh.com/who-trains-the-agent/", link="Explore the map",
       text="An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves."),
@@ -45,7 +45,7 @@ TILES = [
       text="How I use Claude Code to turn working notes into a steady publishing rhythm. I shared it because people kept asking how the essays get made."),
  dict(name="Runway Rockets", art=("img", "assets/runway-rockets.jpg"), url=None, link="Private, for my family",
       text="A small storefront for handmade toy airplanes, each sold with its own build manual. I built it so a kid's designs could become a real, tiny business."),
- dict(name="Lego World", art=("word alt", "lego world"), url=None, link="Private, for my family",
+ dict(name="Lego World", art=("img", "assets/lego-world.jpg"), url=None, link="Private, for my family",
       text="A catalog of my son's Lego creations with photos and notes. I built it so the builds outlive the moment they get taken apart."),
 ]
 

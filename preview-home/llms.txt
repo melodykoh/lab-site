@@ -43,11 +43,9 @@ Melody Koh is a partner at NextView Ventures (seed-stage venture capital, New Yo
 - The Mini Mint: A pretend bank and brokerage with play money. I built it so saving, interest and investing are things my kids do, not things I explain.
 - Who trains the agent?: An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves. https://lab.melodykoh.com/who-trains-the-agent/
 - Learning Loop: An open-source skill for Claude Code that writes down what a working session taught me before the session ends. I built it because the lessons kept disappearing. https://github.com/melodykoh/learning-loop-skill
-- The Automation Curve: A method for deciding how much of a recurring task to hand to AI: push for full automation, find where it breaks, walk back. It started with planning a ski trip. https://github.com/melodykoh/automation-curve
 - Content Machine: How I use Claude Code to turn working notes into a steady publishing rhythm. I shared it because people kept asking how the essays get made. https://github.com/melodykoh/content-machine
 - Runway Rockets: A small storefront for handmade toy airplanes, each sold with its own build manual. I built it so a kid's designs could become a real, tiny business.
 - Lego World: A catalog of my son's Lego creations with photos and notes. I built it so the builds outlive the moment they get taken apart.
-- Homework planner: A printable one-page view of the week's homework with a finish line for each day. I made it to end the Sunday-night scramble.
 
 ## Talks and podcasts
 
@@ -59,15 +57,17 @@ Melody Koh is a partner at NextView Ventures (seed-stage venture capital, New Yo
 - Scaling a Product Organization, Product Talk podcast, episode 105, Products That Count. (Jun 2020) https://productsthatcount.libsyn.com/ep105-nextview-ventures-partner-fmr-blue-apron-product-head-on-scaling-a-product-organization
 - Leading product at a high-growth company, Inside Intercom podcast with Des Traynor. (Dec 2017) https://www.intercom.com/blog/podcasts/nextview-ventures-melody-koh
 
-## NextView investments she has written about
+## What she invests in
 
-- Onboard AI (2025): https://nextview.vc/blog/announcing-our-investment-in-onboard-ai/
-- Prequel (2023): https://nextview.vc/blog/why-we-invested-in-prequel-the-future-of-etl-and-data-sharing/
-- HomePace (2022): https://nextview.vc/blog/why-nextview-invested-in-homepace/
-- Opus (2020): https://nextview.vc/blog/why-we-invested-in-opus/
-- Ten Little (2020): https://nextview.vc/blog/our-investment-in-ten-little/
-- Summer (2019): https://nextview.vc/blog/meet-summer-our-portfolio-company-changing-the-student-loan-landscape/
-- Properly (2018): https://nextview.vc/blog/meet-our-newest-investment-properly/
+Past: the everyday economy (families, household finances, home ownership, frontline workers), then data and AI infrastructure. Current interests:
+
+- Memory for agents: Knowing when a fact stopped being true, and keeping state straight across sessions. Not better retrieval. (https://melodykoh.substack.com/p/the-memory-problem-isnt-retrieval)
+- Context boundaries between agents: Controlling what an agent knows, not only what it is allowed to do, once agents work with the outside world. (https://melodykoh.substack.com/p/the-context-gate)
+- Verification where there is no quick right answer: Checking an agent's work before it ships in fields that lack the fast pass-or-fail signal code has. (https://melodykoh.substack.com/p/the-verification-tax)
+- Company context agents can use: Turning a company's scattered and unwritten knowledge into something an agent can work from. (https://melodykoh.substack.com/p/the-structural-divide)
+- The web and commerce built for agents: The rails for agents that search, book and buy on someone's behalf. (https://melodykoh.substack.com/p/how-the-agent-web-gets-built)
+- Deployment as a product: Getting AI products adopted without an army of forward-deployed engineers, and on-ramps for experts who are not engineers. (https://melodykoh.substack.com/p/what-glp-1-and-claude-code-have-in)
+- The layer power users build for themselves: Products that capture, share and compound the working setup an expert assembles on top of a model. (https://melodykoh.substack.com/p/show-me-your-mech)
 
 ## Profiles
 

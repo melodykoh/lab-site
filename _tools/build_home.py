@@ -21,8 +21,7 @@ def mon(d): y, m, _ = d.split("-"); return "%s %s" % (M[int(m)-1], y)
 DESC = ("Melody Koh is a partner at NextView Ventures and the former head of product at Blue Apron. "
         "An investor who builds: she writes Ground Truth, essays on building products with AI, and ships her own software.")
 
-PICKS = ["the-structural-divide", "the-build-vs-buy-reset", "the-judgment-layer", "single-player-mode", "the-context-gate",
-         "who-captures-the-value", "the-memory-problem-isnt-retrieval", "show-me-your-mech", "the-four-relationships-with-ai"]
+PICKS = ["the-structural-divide", "the-build-vs-buy-reset", "the-judgment-layer", "the-memory-problem-isnt-retrieval", "show-me-your-mech"]
 by_slug = {p["url"].rsplit("/", 1)[1]: p for p in posts}
 
 SAME_AS = [
@@ -42,16 +41,12 @@ TILES = [
       text="An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves."),
  dict(name="Learning Loop", art=("word alt", "learning loop"), url="https://github.com/melodykoh/learning-loop-skill", link="See it on GitHub",
       text="An open-source skill for Claude Code that writes down what a working session taught me before the session ends. I built it because the lessons kept disappearing."),
- dict(name="The Automation Curve", art=("word sky", "automation curve"), url="https://github.com/melodykoh/automation-curve", link="See it on GitHub",
-      text="A method for deciding how much of a recurring task to hand to AI: push for full automation, find where it breaks, walk back. It started with planning a ski trip."),
  dict(name="Content Machine", art=("word", "content machine"), url="https://github.com/melodykoh/content-machine", link="See it on GitHub",
       text="How I use Claude Code to turn working notes into a steady publishing rhythm. I shared it because people kept asking how the essays get made."),
  dict(name="Runway Rockets", art=("img", "assets/runway-rockets.jpg"), url=None, link="Private, for my family",
       text="A small storefront for handmade toy airplanes, each sold with its own build manual. I built it so a kid's designs could become a real, tiny business."),
  dict(name="Lego World", art=("word alt", "lego world"), url=None, link="Private, for my family",
       text="A catalog of my son's Lego creations with photos and notes. I built it so the builds outlive the moment they get taken apart."),
- dict(name="Homework planner", art=("word sky", "one week, one page"), url=None, link="Private, for my family",
-      text="A printable one-page view of the week's homework with a finish line for each day. I made it to end the Sunday-night scramble."),
 ]
 
 NV = "https://nextview.vc/blog/"
@@ -70,14 +65,15 @@ EARLIER = [
  ("Dec 2017", "The Build vs. Buy Hiring Framework", NV + "the-build-vs-buy-hiring-framework/"),
  ("Nov 2017", "What I Learned Helping Blue Apron Grow 25X in 3.5 Years", NV + "what-i-learned-helping-blue-apron-grow-25x-in-3-5-years/"),
 ]
-INVEST = [
- ("2025", "Onboard AI", NV + "announcing-our-investment-in-onboard-ai/"),
- ("2023", "Prequel", NV + "why-we-invested-in-prequel-the-future-of-etl-and-data-sharing/"),
- ("2022", "HomePace", NV + "why-nextview-invested-in-homepace/"),
- ("2020", "Opus", NV + "why-we-invested-in-opus/"),
- ("2020", "Ten Little", NV + "our-investment-in-ten-little/"),
- ("2019", "Summer", NV + "meet-summer-our-portfolio-company-changing-the-student-loan-landscape/"),
- ("2018", "Properly", NV + "meet-our-newest-investment-properly/"),
+GT = "https://melodykoh.substack.com/p/"
+THEMES = [
+ ("Memory for agents", "Knowing when a fact stopped being true, and keeping state straight across sessions. Not better retrieval.", GT + "the-memory-problem-isnt-retrieval", "The Memory Problem Isn't Retrieval"),
+ ("Context boundaries between agents", "Controlling what an agent knows, not only what it is allowed to do, once agents work with the outside world.", GT + "the-context-gate", "The Context Gate"),
+ ("Verification where there is no quick right answer", "Checking an agent's work before it ships in fields that lack the fast pass-or-fail signal code has.", GT + "the-verification-tax", "The Verification Tax"),
+ ("Company context agents can use", "Turning a company's scattered and unwritten knowledge into something an agent can work from.", GT + "the-structural-divide", "The Structural Divide"),
+ ("The web and commerce built for agents", "The rails for agents that search, book and buy on someone's behalf.", GT + "how-the-agent-web-gets-built", "How the Agent Web Gets Built"),
+ ("Deployment as a product", "Getting AI products adopted without an army of forward-deployed engineers, and on-ramps for experts who are not engineers.", GT + "what-glp-1-and-claude-code-have-in", "What GLP-1 and Claude Code Have in Common"),
+ ("The layer power users build for themselves", "Products that capture, share and compound the working setup an expert assembles on top of a model.", GT + "show-me-your-mech", "Show Me Your Mech"),
 ]
 
 BACKGROUND = json.load(open(os.path.join(HERE, "background.json")))
@@ -85,6 +81,9 @@ BACKGROUND = json.load(open(os.path.join(HERE, "background.json")))
 def essay(p, dated):
     t = '<time datetime="%s">%s</time>' % (p["date"], mon(p["date"])) if dated else ""
     return '<li>%s<a href="%s">%s</a><span class="sub">%s</span></li>' % (t, e(p["url"]), e(p["title"]), e(p["sub"] or ""))
+
+def theme(t):
+    return '<li><span class="what">%s</span><span class="note">%s Essay: <a href="%s">%s</a>.</span></li>' % (e(t[0]), e(t[1]), e(t[2]), e(t[3]))
 
 def tile(t):
     kind, val = t["art"]
@@ -173,21 +172,26 @@ page = """<!DOCTYPE html>
 <section class="section" id="writing">
 <div class="section-head"><h2>Writing</h2><p class="section-lede">Ground Truth is where AI capability meets reality. One idea per essay, from building with these models every day.</p></div>
 <div class="section-body">
-<h3>A few to start with</h3>
 <ul class="essays picks">
 {picks}
 </ul>
-<p class="more"><a href="https://melodykoh.substack.com/p/start-here">Start here</a> for a reading order, or <a href="https://melodykoh.substack.com/subscribe">subscribe to Ground Truth</a>.</p>
-<h3>Every essay, newest first</h3>
+<p class="more"><a href="https://melodykoh.substack.com/subscribe">Subscribe to Ground Truth</a></p>
+<div class="folds">
+<details><summary>All {n_essays} Ground Truth essays</summary>
 <ul class="essays all">
 {all}
 </ul>
-<h3>Earlier writing</h3>
-<p class="plain">Before Ground Truth I wrote about product, hiring and consumer startups for NextView. A selection, with <a href="https://nextview.vc/blog/author/melodykoh/">everything on the NextView blog</a>.</p>
+</details>
+<details><summary>Earlier writing on product and startups, 2017 to 2025</summary>
+<p class="plain">Written for NextView, on Medium and the firm's blog. <a href="https://nextview.vc/blog/author/melodykoh/">Everything on the NextView blog</a>.</p>
 <ul class="essays all">
 {medium}
 </ul>
-<p class="more">Older still: <a href="archive/">my blog from 2011 to 2017</a>, written through business school, a startup and my first product jobs.</p>
+</details>
+<details><summary>My first blog, 2011 to 2017</summary>
+<p class="plain">Twenty posts from business school, a startup and my first product jobs, kept as written. <a href="archive/">Browse the old blog</a>.</p>
+</details>
+</div>
 </div>
 </section>
 
@@ -197,15 +201,24 @@ page = """<!DOCTYPE html>
 <ul class="tiles">
 {tiles}
 </ul>
+<p class="swipe-hint">Swipe for all {n_tiles}.</p>
 </div>
 </section>
 
 <section class="section" id="investing">
-<div class="section-head"><h2>Investing</h2><p class="section-lede">NextView investments I've written about, each linked to the post on why we invested.</p></div>
+<div class="section-head"><h2>Investing</h2></div>
 <div class="section-body">
-<ul class="rows">
-{invest}
+<div class="plain">
+<p>At NextView I have invested mostly in the everyday economy: companies for families, household finances, home ownership and frontline workers. More recently I've backed data and AI infrastructure.</p>
+<p>What I look for now follows what I write about: the unsolved problems I run into while building with agents myself. Past investments are on <a href="https://www.linkedin.com/in/melodykoh/">LinkedIn</a>.</p>
+</div>
+<div class="folds">
+<details><summary>Seven areas I'm looking at now</summary>
+<ul class="rows themes">
+{themes}
 </ul>
+</details>
+</div>
 </div>
 </section>
 
@@ -215,6 +228,13 @@ page = """<!DOCTYPE html>
 <ul class="rows">
 {talks}
 </ul>
+<div class="folds">
+<details><summary>{n_more_talks} earlier conversations</summary>
+<ul class="rows">
+{talks_more}
+</ul>
+</details>
+</div>
 </div>
 </section>
 
@@ -224,7 +244,7 @@ page = """<!DOCTYPE html>
 <ul class="rows">
 {background}
 </ul>
-{extra}
+<aside class="fun"><h3>Fun facts</h3>{extra}</aside>
 </div>
 </section>
 
@@ -249,11 +269,12 @@ out = page.format(
     picks="\n".join(essay(by_slug[s], False) for s in PICKS),
     all="\n".join(essay(p, True) for p in posts),
     medium="\n".join('<li><time>%s</time><a href="%s">%s</a></li>' % (d, e(u), e(t)) for d, t, u in EARLIER),
-    invest="\n".join(row(d, t, u, "") for d, t, u in INVEST),
+    themes="\n".join(theme(t) for t in THEMES), n_tiles=len(TILES), n_essays=len(posts),
+    talks_more="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[3:]), n_more_talks=len(talks) - 3,
     tiles="\n".join(tile(t) for t in TILES),
-    talks="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks),
+    talks="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[:3]),
     background="\n".join(row(b["when"], b["what"], b.get("url"), b["note"]) for b in BACKGROUND["rows"]),
-    extra="".join('<p class="plain">%s</p>' % x for x in BACKGROUND.get("extra", [])),
+    extra="".join('<p>%s</p>' % x for x in BACKGROUND.get("extra", [])),
 )
 open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(out)
 
@@ -264,7 +285,7 @@ L = ["# Melody Koh", "", "> " + DESC, "",
 L += ["- [%s](%s): %s" % (p["title"], p["url"], p["sub"] or "") for p in posts]
 L += ["", "## Things she has built", ""] + ["- %s: %s%s" % (t["name"], t["text"], " " + t["url"] if t["url"] else "") for t in TILES]
 L += ["", "## Talks and podcasts", ""] + ["- %s, %s (%s)%s" % (t["what"], t["where"], t["when"], " " + t["url"] if t.get("url") else "") for t in talks]
-L += ["", "## NextView investments she has written about", ""] + ["- %s (%s): %s" % (t, d, u) for d, t, u in INVEST]
+L += ["", "## What she invests in", "", "Past: the everyday economy (families, household finances, home ownership, frontline workers), then data and AI infrastructure. Current interests:", ""] + ["- %s: %s (%s)" % (t[0], t[1], t[2]) for t in THEMES]
 L += ["", "## Profiles", ""] + ["- " + u for u in SAME_AS]
 open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 

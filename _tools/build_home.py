@@ -36,7 +36,7 @@ TILES = [
  dict(name="臥龍傳, a Three Kingdoms game", art=("img", "assets/kongming.jpg"), url="https://kongming-ipad-game.vercel.app", link="Play it",
       text="A tactics game for iPad set in the Three Kingdoms, with the Chinese read aloud. I made it so reading practice comes inside a story my kids want to finish."),
  dict(name="The Mini Mint", art=("img", "assets/mini-mint.jpg"), url=None, link="Private, for my family",
-      text="A pretend bank and brokerage with play money. I built it so saving, interest and investing are things my kids do, not things I explain."),
+      text="A family bank ledger for my kids' real money: cash, a money-market fund, CDs and stocks, with real gains that I pay out. I built it so saving, interest and investing are things they do, not things I explain."),
  dict(name="Who trains the agent?", art=("word", "who trains the agent?"), url="https://lab.melodykoh.com/who-trains-the-agent/", link="Explore the map",
       text="An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves."),
  dict(name="Learning Loop", art=("word alt", "learning loop"), url="https://github.com/melodykoh/learning-loop-skill", link="See it on GitHub",

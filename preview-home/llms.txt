@@ -40,7 +40,7 @@ Melody Koh is a partner at NextView Ventures (seed-stage venture capital, New Yo
 
 - Hanzi Dojo: A Mandarin practice app for kids, with three drills and dojo belts to earn. I built it so my kids learn the traditional characters I grew up with, a few minutes a day. https://hanzi-dojo.vercel.app
 - 臥龍傳, a Three Kingdoms game: A tactics game for iPad set in the Three Kingdoms, with the Chinese read aloud. I made it so reading practice comes inside a story my kids want to finish. https://kongming-ipad-game.vercel.app
-- The Mini Mint: A pretend bank and brokerage with play money. I built it so saving, interest and investing are things my kids do, not things I explain.
+- The Mini Mint: A family bank ledger for my kids' real money: cash, a money-market fund, CDs and stocks, with real gains that I pay out. I built it so saving, interest and investing are things they do, not things I explain.
 - Who trains the agent?: An interactive map of AI agent products and who supplies the know-how behind each one. It goes with a Ground Truth essay, so readers can check the data themselves. https://lab.melodykoh.com/who-trains-the-agent/
 - Learning Loop: An open-source skill for Claude Code that writes down what a working session taught me before the session ends. I built it because the lessons kept disappearing. https://github.com/melodykoh/learning-loop-skill
 - Content Machine: How I use Claude Code to turn working notes into a steady publishing rhythm. I shared it because people kept asking how the essays get made. https://github.com/melodykoh/content-machine

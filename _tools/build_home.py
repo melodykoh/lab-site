@@ -66,15 +66,20 @@ EARLIER = [
  ("Nov 2017", "What I Learned Helping Blue Apron Grow 25X in 3.5 Years", NV + "what-i-learned-helping-blue-apron-grow-25x-in-3-5-years/"),
 ]
 GT = "https://melodykoh.substack.com/p/"
-THEMES = [
+THEMES_HARNESS = [
  ("Memory for agents", "Knowing when a fact stopped being true, and keeping state straight across sessions. Not better retrieval.", GT + "the-memory-problem-isnt-retrieval", "The Memory Problem Isn't Retrieval"),
  ("Context boundaries between agents", "Controlling what an agent knows, not only what it is allowed to do, once agents work with the outside world.", GT + "the-context-gate", "The Context Gate"),
- ("Verification where there is no quick right answer", "Checking an agent's work before it ships in fields that lack the fast pass-or-fail signal code has.", GT + "the-verification-tax", "The Verification Tax"),
- ("Company context agents can use", "Turning a company's scattered and unwritten knowledge into something an agent can work from.", GT + "the-structural-divide", "The Structural Divide"),
- ("The web and commerce built for agents", "The rails for agents that search, book and buy on someone's behalf.", GT + "how-the-agent-web-gets-built", "How the Agent Web Gets Built"),
- ("Deployment as a product", "Getting AI products adopted without an army of forward-deployed engineers, and on-ramps for experts who are not engineers.", GT + "what-glp-1-and-claude-code-have-in", "What GLP-1 and Claude Code Have in Common"),
- ("The layer power users build for themselves", "Products that capture, share and compound the working setup an expert assembles on top of a model.", GT + "show-me-your-mech", "Show Me Your Mech"),
+ ("Verification and oversight", "Checking an agent's work in fields with no quick right answer, and learning about its mistakes without waiting for it to volunteer them.", GT + "the-denominator", "The Denominator"),
+ ("Teaching agents expert judgment", "Who supplies the know-how behind an agent, how it gets trained, and how to train past the level of your own best people.", GT + "the-grader-is-the-ceiling", "The grader is the ceiling"),
+ ("One person directing many agents", "The working layer a power user builds on top of a model: skills, instructions and hand-offs that let one person run a team of agents and share how they do it.", GT + "show-me-your-mech", "Show Me Your Mech"),
 ]
+THEMES_ECONOMY = [
+ ("The operating system for an AI-native company", "Getting from one person's productivity gain to a company that works differently: shared context, shared skills, and someone who owns the problem.", GT + "single-player-mode", "Single-Player Mode"),
+ ("Deployment as a product", "Getting AI products adopted without an army of forward-deployed engineers, and on-ramps for experts who are not engineers.", GT + "what-glp-1-and-claude-code-have-in", "What GLP-1 and Claude Code Have in Common"),
+ ("Personal agents", "Agents that act for one person across their inbox, calendar and errands, and what people must hand over to get that.", GT + "the-frictionless-bargain", "The Frictionless Bargain"),
+ ("Agentic commerce", "Agents that research, book and buy for someone, the rails merchants need to serve them, and what that does to habits built around today's marketplaces.", GT + "how-the-agent-web-gets-built", "How the Agent Web Gets Built"),
+]
+THEMES = THEMES_HARNESS + THEMES_ECONOMY
 
 BACKGROUND = json.load(open(os.path.join(HERE, "background.json")))
 
@@ -210,12 +215,17 @@ page = """<!DOCTYPE html>
 <div class="section-body">
 <div class="plain">
 <p>Historically I've been a generalist, investing mostly in application-layer companies across consumer, marketplaces, vertical SaaS, and products built for technical users such as product, engineering and data teams.</p>
-<p>What I look for now follows what I write about: the unsolved problems I run into while building with agents myself.</p>
+<p>What I look for now follows what I write about: what sits in and around the agent harness, and how agents meet the real economy, in how we work and in how we spend our time and money.</p>
 </div>
 <div class="folds">
-<details><summary>Seven areas I'm looking at now</summary>
+<details><summary>{n_themes} areas I'm looking at now</summary>
+<h3>In and around the agent harness</h3>
 <ul class="rows themes">
-{themes}
+{themes_harness}
+</ul>
+<h3>Where agents meet the real economy</h3>
+<ul class="rows themes">
+{themes_economy}
 </ul>
 </details>
 </div>
@@ -269,7 +279,7 @@ out = page.format(
     picks="\n".join(essay(by_slug[s], False) for s in PICKS),
     all="\n".join(essay(p, True) for p in posts),
     medium="\n".join('<li><time>%s</time><a href="%s">%s</a></li>' % (d, e(u), e(t)) for d, t, u in EARLIER),
-    themes="\n".join(theme(t) for t in THEMES), n_tiles=len(TILES), n_essays=len(posts),
+    themes_harness="\n".join(theme(t) for t in THEMES_HARNESS), themes_economy="\n".join(theme(t) for t in THEMES_ECONOMY), n_themes={5: "Five", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}.get(len(THEMES), str(len(THEMES))), n_tiles=len(TILES), n_essays=len(posts),
     talks_more="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[3:]), n_more_talks=len(talks) - 3,
     tiles="\n".join(tile(t) for t in TILES),
     talks="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[:3]),

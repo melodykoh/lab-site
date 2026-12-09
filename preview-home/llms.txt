@@ -63,11 +63,13 @@ Historically a generalist, investing mostly in application-layer companies acros
 
 - Memory for agents: Knowing when a fact stopped being true, and keeping state straight across sessions. Not better retrieval. (https://melodykoh.substack.com/p/the-memory-problem-isnt-retrieval)
 - Context boundaries between agents: Controlling what an agent knows, not only what it is allowed to do, once agents work with the outside world. (https://melodykoh.substack.com/p/the-context-gate)
-- Verification where there is no quick right answer: Checking an agent's work before it ships in fields that lack the fast pass-or-fail signal code has. (https://melodykoh.substack.com/p/the-verification-tax)
-- Company context agents can use: Turning a company's scattered and unwritten knowledge into something an agent can work from. (https://melodykoh.substack.com/p/the-structural-divide)
-- The web and commerce built for agents: The rails for agents that search, book and buy on someone's behalf. (https://melodykoh.substack.com/p/how-the-agent-web-gets-built)
+- Verification and oversight: Checking an agent's work in fields with no quick right answer, and learning about its mistakes without waiting for it to volunteer them. (https://melodykoh.substack.com/p/the-denominator)
+- Teaching agents expert judgment: Who supplies the know-how behind an agent, how it gets trained, and how to train past the level of your own best people. (https://melodykoh.substack.com/p/the-grader-is-the-ceiling)
+- One person directing many agents: The working layer a power user builds on top of a model: skills, instructions and hand-offs that let one person run a team of agents and share how they do it. (https://melodykoh.substack.com/p/show-me-your-mech)
+- The operating system for an AI-native company: Getting from one person's productivity gain to a company that works differently: shared context, shared skills, and someone who owns the problem. (https://melodykoh.substack.com/p/single-player-mode)
 - Deployment as a product: Getting AI products adopted without an army of forward-deployed engineers, and on-ramps for experts who are not engineers. (https://melodykoh.substack.com/p/what-glp-1-and-claude-code-have-in)
-- The layer power users build for themselves: Products that capture, share and compound the working setup an expert assembles on top of a model. (https://melodykoh.substack.com/p/show-me-your-mech)
+- Personal agents: Agents that act for one person across their inbox, calendar and errands, and what people must hand over to get that. (https://melodykoh.substack.com/p/the-frictionless-bargain)
+- Agentic commerce: Agents that research, book and buy for someone, the rails merchants need to serve them, and what that does to habits built around today's marketplaces. (https://melodykoh.substack.com/p/how-the-agent-web-gets-built)
 
 ## Profiles
 

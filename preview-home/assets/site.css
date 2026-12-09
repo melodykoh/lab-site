@@ -81,6 +81,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .folds summary:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .folds details > :not(summary) { margin-bottom: 1.25rem; }
 .folds details > ul li:first-child { border-top: 0; }
+.folds details > h3 { margin: 0.5rem 0 0.25rem; font-size: 1rem; color: var(--red); }
 .rows.themes li { grid-template-columns: 1fr; }
 .rows.themes .note { grid-column: 1; }
 .fun { background: var(--wash); border-radius: 14px; padding: 1.1rem 1.25rem 1.2rem; margin-top: 2rem; max-width: var(--measure); }

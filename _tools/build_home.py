@@ -209,8 +209,8 @@ page = """<!DOCTYPE html>
 <div class="section-head"><h2>Investing</h2></div>
 <div class="section-body">
 <div class="plain">
-<p>At NextView I have invested mostly in the everyday economy: companies for families, household finances, home ownership and frontline workers. More recently I've backed data and AI infrastructure.</p>
-<p>What I look for now follows what I write about: the unsolved problems I run into while building with agents myself. Past investments are on <a href="https://www.linkedin.com/in/melodykoh/">LinkedIn</a>.</p>
+<p>Historically I've been a generalist, investing mostly in application-layer companies across consumer, marketplaces, vertical SaaS, and products built for technical users such as product, engineering and data teams.</p>
+<p>What I look for now follows what I write about: the unsolved problems I run into while building with agents myself.</p>
 </div>
 <div class="folds">
 <details><summary>Seven areas I'm looking at now</summary>
@@ -285,7 +285,7 @@ L = ["# Melody Koh", "", "> " + DESC, "",
 L += ["- [%s](%s): %s" % (p["title"], p["url"], p["sub"] or "") for p in posts]
 L += ["", "## Things she has built", ""] + ["- %s: %s%s" % (t["name"], t["text"], " " + t["url"] if t["url"] else "") for t in TILES]
 L += ["", "## Talks and podcasts", ""] + ["- %s, %s (%s)%s" % (t["what"], t["where"], t["when"], " " + t["url"] if t.get("url") else "") for t in talks]
-L += ["", "## What she invests in", "", "Past: the everyday economy (families, household finances, home ownership, frontline workers), then data and AI infrastructure. Current interests:", ""] + ["- %s: %s (%s)" % (t[0], t[1], t[2]) for t in THEMES]
+L += ["", "## What she invests in", "", "Historically a generalist, investing mostly in application-layer companies across consumer, marketplaces, vertical SaaS, and products built for technical users (product, engineering and data teams). Current interests:", ""] + ["- %s: %s (%s)" % (t[0], t[1], t[2]) for t in THEMES]
 L += ["", "## Profiles", ""] + ["- " + u for u in SAME_AS]
 open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 

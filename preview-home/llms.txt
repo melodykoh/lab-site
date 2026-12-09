@@ -59,7 +59,7 @@ Melody Koh is a partner at NextView Ventures (seed-stage venture capital, New Yo
 
 ## What she invests in
 
-Past: the everyday economy (families, household finances, home ownership, frontline workers), then data and AI infrastructure. Current interests:
+Historically a generalist, investing mostly in application-layer companies across consumer, marketplaces, vertical SaaS, and products built for technical users (product, engineering and data teams). Current interests:
 
 - Memory for agents: Knowing when a fact stopped being true, and keeping state straight across sessions. Not better retrieval. (https://melodykoh.substack.com/p/the-memory-problem-isnt-retrieval)
 - Context boundaries between agents: Controlling what an agent knows, not only what it is allowed to do, once agents work with the outside world. (https://melodykoh.substack.com/p/the-context-gate)

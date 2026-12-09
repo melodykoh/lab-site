@@ -280,9 +280,9 @@ out = page.format(
     all="\n".join(essay(p, True) for p in posts),
     medium="\n".join('<li><time>%s</time><a href="%s">%s</a></li>' % (d, e(u), e(t)) for d, t, u in EARLIER),
     themes_harness="\n".join(theme(t) for t in THEMES_HARNESS), themes_economy="\n".join(theme(t) for t in THEMES_ECONOMY), n_themes={5: "Five", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}.get(len(THEMES), str(len(THEMES))), n_tiles=len(TILES), n_essays=len(posts),
-    talks_more="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[3:]), n_more_talks=len(talks) - 3,
+    talks_more="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[4:]), n_more_talks=len(talks) - 4,
     tiles="\n".join(tile(t) for t in TILES),
-    talks="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[:3]),
+    talks="\n".join(row(t["when"], t["what"], t.get("url"), t["where"]) for t in talks[:4]),
     background="\n".join(row(b["when"], b["what"], b.get("url"), b["note"]) for b in BACKGROUND["rows"]),
     extra="".join('<p>%s</p>' % x for x in BACKGROUND.get("extra", [])),
 )
